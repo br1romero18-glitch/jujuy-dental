@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E6F0EF"/><stop offset="1" stop-color="#F3EBDF"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#bg)"/>
+<path d="M120 250 Q400 120 680 250 Q700 440 400 520 Q100 440 120 250Z" fill="#B9605F"/>
+<path d="M150 262 Q400 150 650 262 Q660 400 400 480 Q140 400 150 262Z" fill="#8E3F44"/>
+<g transform="translate(190 317.0) rotate(0 26.0 40.0)"><rect width="52" height="80" rx="22" fill="#FFFFFF" stroke="#E2DED2" stroke-width="2"/><rect x="8" y="8" width="12" height="50" rx="6" fill="#fff" opacity="0.55"/></g>
+<g transform="translate(246 301.3265306122449) rotate(0 26.0 40.0)"><rect width="52" height="80" rx="22" fill="#FFFFFF" stroke="#E2DED2" stroke-width="2"/><rect x="8" y="8" width="12" height="50" rx="6" fill="#fff" opacity="0.55"/></g>
+<g transform="translate(302 290.8775510204082) rotate(0 26.0 40.0)"><rect width="52" height="80" rx="22" fill="#FFFFFF" stroke="#E2DED2" stroke-width="2"/><rect x="8" y="8" width="12" height="50" rx="6" fill="#fff" opacity="0.55"/></g>
+<g transform="translate(358 285.6530612244898) rotate(0 26.0 46.0)"><rect width="52" height="92" rx="22" fill="#FFFFFF" stroke="#E2DED2" stroke-width="2"/><rect x="8" y="8" width="12" height="62" rx="6" fill="#fff" opacity="0.55"/></g>
+<g transform="translate(414 285.6530612244898) rotate(0 26.0 46.0)"><rect width="52" height="92" rx="22" fill="#FFFFFF" stroke="#E2DED2" stroke-width="2"/><rect x="8" y="8" width="12" height="62" rx="6" fill="#fff" opacity="0.55"/></g>
+<g transform="translate(470 290.8775510204082) rotate(0 26.0 40.0)"><rect width="52" height="80" rx="22" fill="#FFFFFF" stroke="#E2DED2" stroke-width="2"/><rect x="8" y="8" width="12" height="50" rx="6" fill="#fff" opacity="0.55"/></g>
+<g transform="translate(526 301.3265306122449) rotate(0 26.0 40.0)"><rect width="52" height="80" rx="22" fill="#FFFFFF" stroke="#E2DED2" stroke-width="2"/><rect x="8" y="8" width="12" height="50" rx="6" fill="#fff" opacity="0.55"/></g>
+<g transform="translate(582 317.0) rotate(0 26.0 40.0)"><rect width="52" height="80" rx="22" fill="#FFFFFF" stroke="#E2DED2" stroke-width="2"/><rect x="8" y="8" width="12" height="50" rx="6" fill="#fff" opacity="0.55"/></g>
+</svg>
