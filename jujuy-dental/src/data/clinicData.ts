@@ -13,10 +13,10 @@ export const clinicData = {
 
   contact: {
     // Solo números, con código de país: 54 (Argentina) + 9 + código de área + número. EJEMPLO.
-    whatsapp: "5493885550200",
-    whatsappDisplay: "+54 9 388 555-0200",
-    phone: "+543885550200",
-    phoneDisplay: "(0388) 555-0200",
+    whatsapp: "5493518970200",
+    whatsappDisplay: "+54 9 351 897-0200",
+    phone: "+543518970200",
+    phoneDisplay: "(0351) 897-0200",
     whatsappMessage: "Hola Jujuy Dental, quisiera pedir un turno YA.",
     address: "ALVEAR 123, San Salvador de Jujuy, Jujuy", // EJEMPLO
     instagramHandle: "@jujuydental",
